@@ -56,6 +56,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: EUM-Gateway-Windows
+          retention-days: 3
           path: EUM-Gateway-Windows.zip
       - name: Release
         if: github.ref == 'refs/heads/main'
